@@ -15,18 +15,17 @@ I enjoy learning programming, solving problems, and building practical projects 
 
 ### 📂 Projects
 
-Student Result Manager – A Python-based application for managing student records and calculating academic results.
+● **Student Result Manager – A Python-based application for managing student records and calculating academic results.**
 
-Password Manager – A Python-based application for generating and managing passwords, with data stored in text files.
-----------------------------------------------------------------------------------------------------------------------------
+● **Password Manager – A Python-based application for generating and managing passwords, with data stored in text files.**
+____________________________________________________________________________________________________________________________________________________________________
 
-Student Management System – A Python-based application for managing student information and records using SQLite database.
-----------------------------------------------------------------------------------------------------------------------------
+● **Student Management System – A Python-based application for managing student information and records using SQLite database.**
+____________________________________________________________________________________________________________________________________________________________________
+● **Pharmacy Manager - A Python-based pharmacy management application using SQLite for data storage, with login/sign-up authentication and password hashing.**
+____________________________________________________________________________________________________________________________________________________________________
 
-Pharmacy Manager – Pharmacy Manager – A Python-based pharmacy management application using SQLite for data storage, with login/sign-up authentication and password hashing.
-----------------------------------------------------------------------------------------------------------------------------
-
-**Python Practice Repository** – Collection of **Python programming exercises, assignments, and problem-solving practice**. **(private)**
+● **Python Practice Repository** – Collection of **Python programming exercises, assignments, and problem-solving practice**. **(private)**
 
 ### 🎯 Currently
 
