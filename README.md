@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Onkar 👋
 
-<!--
-**0nkar404/0nkar404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | Python Developer
 
-Here are some ideas to get you started:
+I'm a B.Tech graduate in Artificial Intelligence and Data Science (2025), interested in software development and backend engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning programming, solving problems, and building practical projects to improve my development skills.
+
+### 🛠️ Technical Skills
+
+- **Languages:** Python, SQL
+- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures
+- **Database:** SQL
+- **Tools:** Git, GitHub, VS Code
+
+### 📂 Projects
+
+Student Result Manager – A Python-based application for managing student records and calculating academic results.
+
+Password Manager – A Python-based application for generating and managing passwords, with data stored in text files.
+----------------------------------------------------------------------------------------------------------------------------
+
+Student Management System – A Python-based application for managing student information and records using SQLite database.
+----------------------------------------------------------------------------------------------------------------------------
+
+Pharmacy Manager – Pharmacy Manager – A Python-based pharmacy management application using SQLite for data storage, with login/sign-up authentication and password hashing.
+----------------------------------------------------------------------------------------------------------------------------
+
+**Python Practice Repository** – Collection of **Python programming exercises, assignments, and problem-solving practice**. **(private)**
+
+### 🎯 Currently
+
+- Improving my Python programming skills.
+- Practicing problem-solving and DSA.
+- Learning backend development.
+- Building practical software projects.
+
+### 🤝 Open to Opportunities
+
+Open to entry-level Software Engineer and Python Developer roles, internships, and opportunities to learn and contribute to real-world projects.
