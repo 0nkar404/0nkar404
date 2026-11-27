@@ -26,6 +26,7 @@ ________________________________________________________________________________
 ____________________________________________________________________________________________________________________________________________________________________
 
 ● **Python Practice Repository** – Collection of **Python programming exercises, assignments, and problem-solving practice**. **(private)**
+● **Other Projects** – Currently private.
 
 ### 🎯 Currently
 
